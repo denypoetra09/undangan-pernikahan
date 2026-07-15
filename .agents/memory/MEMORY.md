@@ -1,0 +1,4 @@
+- [Netlify/AWS storage asks on Replit](replit-storage-substitution.md) — always substitute Replit Object Storage for Netlify Blobs / S3-style asks; confirm with user, don't block.
+- [Single-admin cookie auth pattern](single-admin-cookie-auth.md) — lightweight admin-only apps use signed cookie via cookie-parser, not Replit Auth/Clerk.
+- [object-storage-web lib needs composite tsconfig](object-storage-web-tsconfig.md) — skill template's tsconfig.json lacks `composite: true`, breaks project references.
+- [zod v3 catalog breaks OpenAPI format:uri](zod-v3-format-uri.md) — orval emits `zod.url()` (v4-only) for `format: uri` strings; this project pins zod v3.
