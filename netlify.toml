@@ -1,0 +1,13 @@
+[build]
+  base = "."
+  command = "pnpm --filter @workspace/wedding-invitation run build"
+  publish = "artifacts/wedding-invitation/dist/public"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Client-side routing (React) — let the app handle unknown paths.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
